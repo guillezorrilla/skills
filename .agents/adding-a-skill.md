@@ -42,7 +42,7 @@ model-invoked vs user-invoked per [../../.agents/invocation.md](../invocation.md
 
 ```bash
 npm run check          # frontmatter on every shipped skill
-npm run check:plugin   # claude plugin validate . --strict
+npm run check:plugin   # claude plugin validate .
 npm run link           # re-link into ~/.claude/skills and ~/.agents/skills
 ```
 
