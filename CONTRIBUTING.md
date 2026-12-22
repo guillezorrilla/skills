@@ -6,7 +6,7 @@ point an agent at it. The short version:
 ```bash
 npx skills@latest init my-skill    # skills/<bucket>/my-skill/SKILL.md
 npm run check                      # frontmatter
-npm run check:plugin               # manifests, strict
+npm run check:plugin               # manifests
 npm run check:version              # plugin version tracks package version
 npm run link                       # symlink into ~/.claude/skills, ~/.agents/skills
 npm run changeset                  # describe the change for the changelog

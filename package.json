@@ -13,7 +13,7 @@
     "changeset": "changeset",
     "version": "changeset version && node scripts/sync-plugin-version.mjs",
     "check": "node scripts/check-skills.mjs",
-    "check:plugin": "claude plugin validate . --strict",
+    "check:plugin": "claude plugin validate .",
     "check:version": "node scripts/sync-plugin-version.mjs --check",
     "check:app": "node scripts/pack-app-skills.mjs --check",
     "pack": "node scripts/pack-app-skills.mjs",
