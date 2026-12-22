@@ -1,5 +1,20 @@
 # @guillezorrilla/skills
 
+## 1.13.0
+
+### Minor Changes
+
+- [#2](https://github.com/guillezorrilla/skills/pull/2) [`3166578`](https://github.com/guillezorrilla/skills/commit/316657852a154ff8ff36839f3868d36690bcda0e) Thanks [@guillezorrilla](https://github.com/guillezorrilla)! - Four engineering skills give clearer instructions.
+
+  - **`implement`** now commits, pushes and opens pull requests when the user, the task or the
+    project's instructions say to. Without that, it still leaves them to the user.
+  - **`diagnosing-bugs`** replaces every secret with `<REDACTED>` before showing commands, output
+    or captured files.
+  - **`domain-modeling`** uses a project's `CONTEXT.md` as the glossary when there is one, instead
+    of creating another.
+  - **`efficient-fable`** routes to Opus without pinning a version, and drops benchmark scores that
+    go out of date.
+
 ## 1.12.0
 
 ### Minor Changes
