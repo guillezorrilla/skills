@@ -86,7 +86,7 @@ Work on a branch. **Never commit to or push the default branch**, check `convent
 
 Match the team's observed branch naming and commit format rather than your own preference. If their commits carry a ticket key, yours must too, some CI setups reject the ones that do not.
 
-**Do not commit, push, or open pull requests.** The user does those. When the work is done, leave the tree reviewable and summarise what changed. If they explicitly ask you to commit, do it, and add no co-author or tool-attribution trailers.
+**Do not commit, push, or open pull requests unless the user, the task or the project's instructions say to.** Otherwise the user does those. When the work is done, leave the tree reviewable and summarise what changed. If they explicitly ask you to commit, do it, and add no co-author or tool-attribution trailers.
 
 ## Review
 
@@ -132,5 +132,5 @@ Keep any review notes short and blunt: three to five lines, the problem and the 
 - [ ] Anything left out is named, with the reason
 - [ ] Unrelated findings are listed, not fixed
 - [ ] Work is on a branch, never the default branch
-- [ ] Nothing was committed, pushed, or opened as a PR unless explicitly asked
+- [ ] Nothing was committed, pushed, or opened as a PR unless the user, the task or the project's instructions said to
 - [ ] Where the work runs somewhere, that is where it was verified, or the local-only limit was stated

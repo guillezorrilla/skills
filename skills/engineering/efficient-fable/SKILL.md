@@ -44,15 +44,15 @@ Reserve Fable for:
 
 ## Routing
 
-Pick the **bill** first, then the tier within it. Codex is a *separate bill, not a smarter brain*. Opus 5 leads gpt-5.6 Sol by **+14.6 pts on SWE-bench Pro**, wins 9 of 12 benchmarks, and wins debugging outright. Route to codex to preserve Claude quota, never for quality.
+Pick the **bill** first, then the tier within it. Codex is a *separate bill, not a smarter brain*. Route to codex to preserve Claude quota, never for quality.
 
 | Work | codex lane open | codex lane closed |
 | --- | --- | --- |
 | search, read, summarize, reduce output | Haiku | Haiku |
 | changes the brief already fully specifies | Sonnet | Sonnet |
-| **default implementation** | **codex Sol at xhigh** | **Opus 5** |
-| long-horizon: many files, tests, follow-ups | codex Sol | Opus 5 |
-| debugging, and the one hard call | Opus 5 | Opus 5 |
+| **default implementation** | **codex Sol at xhigh** | **Opus** |
+| long-horizon: many files, tests, follow-ups | codex Sol | Opus |
+| debugging, and the one hard call | Opus | Opus |
 | overflow when the codex plan rate-limits | codex Terra | Sonnet, and say quality dropped |
 | plan, brief, judge, synthesize | Fable | Fable |
 
@@ -116,7 +116,7 @@ Soft defaults, not rules:
 - **Research**: cheap agents scan docs, prior art, APIs and surfaces in parallel; Fable decides what evidence changes the plan.
 - **Coding**: bounded slices out; integration and final review kept in. Shared-target coordination never delegates.
 - **Testing**: Fable picks the validation direction; a cheap agent runs the targeted checks and reduces the output, reporting the exact commands, the failures, and whether a failure looks flaky, environmental, or real.
-- **Debugging**: cheap agents cluster logs and reproduce; the diagnosis goes to Opus 5 either way, because that is its clearest win. The diagnosing-bugs skill carries the loop discipline, where it is installed.
+- **Debugging**: cheap agents cluster logs and reproduce; the diagnosis goes to Opus either way. The diagnosing-bugs skill carries the loop discipline, where it is installed.
 - **Documents and data**: the same shape with different units: slices are sections, sheets, or folders rather than files; `owns` is the section or tab; verification is the artifact opened and inspected. A cheap agent drafts or transforms one section, Fable keeps voice, structure and argument coherent across them. Two agents writing one document is the same clobbering problem as two writing one file.
 
 If a task is small, or the validation needs delicate judgment, keep it with Fable.

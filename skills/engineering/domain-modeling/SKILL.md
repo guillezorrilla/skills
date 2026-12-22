@@ -25,6 +25,8 @@ So the discipline is not "write documentation". It is capturing a term or a deci
 
 ## The glossary
 
+If the project has a `CONTEXT.md`, that is the glossary: update it instead of creating another.
+
 One term per entry, defined as it is used **in this project**, not as the industry uses it. The value is precision about local meaning, especially where local meaning differs from the obvious one.
 
 ```
