@@ -24,6 +24,10 @@ The whole discipline is: prove the bug exists, build something that goes red bec
 - Adding a missing feature. Absent behaviour is not a bug; use `tdd`.
 - Reviewing a change for latent problems, that is `code-review-and-quality`.
 
+## Redact secrets
+
+Replace every secret with `<REDACTED>` before showing commands, output or captured files. Captured requests and logs often carry auth headers, so quote only the lines that matter.
+
 ## Stop the line
 
 A failing test or a red build is the current task. Not after this feature, not in the next commit.
